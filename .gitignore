@@ -1,0 +1,12 @@
+# Kiro
+.kiro/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# PyInstaller
+build/
+dist/
+*.spec
